@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+admin/node_modules/
+Backend/node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+admin/.env
+Backend/.env
+frontend/.env
+
+# Build folders
+build/
+dist/
+frontend/build/
+admin/build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
